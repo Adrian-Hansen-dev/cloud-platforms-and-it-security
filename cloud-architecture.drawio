@@ -165,7 +165,7 @@
         <mxCell id="etSA-ObVODC7iTag2UzN-53" edge="1" parent="1" source="etSA-ObVODC7iTag2UzN-40" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0.5;entryY=0;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;exitX=1;exitY=0.5;exitDx=0;exitDy=0;" target="v7Ka2Gw4z0vlUPc5hho--1">
           <mxGeometry relative="1" as="geometry" />
         </mxCell>
-        <mxCell id="etSA-ObVODC7iTag2UzN-54" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 19px;&quot;&gt;GCP AI Agen Migration Pipeline&lt;/font&gt;" vertex="1">
+        <mxCell id="etSA-ObVODC7iTag2UzN-54" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;font style=&quot;font-size: 19px;&quot;&gt;GCP AI Agent Migration Pipeline&lt;/font&gt;" vertex="1">
           <mxGeometry height="30" width="380" x="-500" as="geometry" />
         </mxCell>
         <mxCell id="etSA-ObVODC7iTag2UzN-56" edge="1" parent="1" source="etSA-ObVODC7iTag2UzN-55" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="etSA-ObVODC7iTag2UzN-30">
