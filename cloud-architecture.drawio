@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Seite-1" id="zezUu58nEZ91gwwKO3Fg">
-    <mxGraphModel dx="3014" dy="2510" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+    <mxGraphModel dx="2133" dy="1970" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -16,7 +16,7 @@
           </mxGeometry>
         </mxCell>
         <mxCell id="FyqRBcczfhAPoao8hVg2-1" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=#6c8ebf;fillColor=#dae8fc;" value="" vertex="1">
-          <mxGeometry height="350" width="310" x="80" y="240" as="geometry" />
+          <mxGeometry height="350" width="240" x="80" y="240" as="geometry" />
         </mxCell>
         <mxCell id="v7Ka2Gw4z0vlUPc5hho--1" parent="1" style="shape=mxgraph.gcp2.doubleRect;fillColor=#ffffff;strokeColor=#dddddd;shadow=1;strokeWidth=1;rounded=1;absoluteArcSize=1;arcSize=2;" value="" vertex="1">
           <mxGeometry height="68" width="233" x="587" y="-40" as="geometry" />
@@ -78,11 +78,11 @@
             <mxPoint x="541.0000000000005" y="434" as="sourcePoint" />
           </mxGeometry>
         </mxCell>
-        <mxCell id="etSA-ObVODC7iTag2UzN-18" edge="1" parent="1" source="etSA-ObVODC7iTag2UzN-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=0.75;exitY=0;exitDx=0;exitDy=0;" target="etSA-ObVODC7iTag2UzN-40">
-          <mxGeometry relative="1" as="geometry">
+        <mxCell id="etSA-ObVODC7iTag2UzN-18" edge="1" parent="1" source="etSA-ObVODC7iTag2UzN-4" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;defaultLabelBackgroundColor=page;labelPadding=0 4;entryX=0;entryY=0.5;entryDx=0;entryDy=0;exitX=1;exitY=0.25;exitDx=0;exitDy=0;" target="etSA-ObVODC7iTag2UzN-40">
+          <mxGeometry relative="1" x="-0.061" as="geometry">
             <Array as="points">
-              <mxPoint x="330" y="380" />
-              <mxPoint x="330" y="134" />
+              <mxPoint x="370" y="397" />
+              <mxPoint x="370" y="134" />
             </Array>
             <mxPoint x="430" y="434" as="targetPoint" />
           </mxGeometry>
